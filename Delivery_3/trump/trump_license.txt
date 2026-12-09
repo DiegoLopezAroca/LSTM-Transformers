@@ -1,0 +1,7 @@
+Source: https://huggingface.co/datasets/coastalcph/populism-trump-chronos
+
+TRUMP-CHRONOS dataset by Ilias Chalkidis, Stephanie Brandl, and Paris Aslanidis, accompanying the paper "Identifying Fine-grained Forms of Populism in Political Discourse: A Case Study on Donald Trump's Presidential Campaigns" (https://arxiv.org/abs/2507.19303).
+
+License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0), https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+trump_train.txt and trump_val.txt contain 16 speeches from Donald Trump's 2024 campaign taken from this dataset. The sentences are unchanged; they are only arranged one per line, with a blank line between speeches.
